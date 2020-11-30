@@ -1,6 +1,12 @@
 # Welcome to the websiteGoolgeLighthouseQAAssessor wiki!
 
 ## Introduction
+This tool is run using nodejs and allows the user to measure the basic google lighthouse functions or 
+ - performance
+ - accessibility
+ - seo
+ - best practices 
+ - pwa - progressive web application
 
 
 ## Usage
